@@ -1,1 +1,12 @@
-Welcome to the cetragore wiki!
+Welcome to the cetragore wiki! This wiki serves as the documentation for the [[https://cetragore.com][Cetragore]] website source code.
+
+* Requirements
+- NodeJS v18+
+- Hugo Extended (v.18+)
+
+* Installation
+#+begin_src sh
+git clone https://github.com/jhilker98/cetragore.git
+cd cetragore
+npm install
+#+end_src
