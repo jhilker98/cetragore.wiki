@@ -10,3 +10,19 @@ git clone https://github.com/jhilker98/cetragore.git
 cd cetragore
 npm install
 #+end_src
+
+* Social Media Links 
+Links to the band's social media are defined in =config.yaml= with the format ={name: string, url: string, icon: string}=. Here's an example:
+
+#+begin_src yaml
+params:
+  socials:
+    - url: 'https://open.spotify.com/artist/6K4B8NOZoR3oVQRsu1jfxk?si=1u-6ChHRTpK-7fUhVBCOGQ'
+      name: Spotify
+      icon: fab fa-spotify
+#+end_src
+
+Add more by copying the example here.
+
+* Changing Member Images
+Band members' information is defined in =data/members.yaml= in the format of ={name: string, instruments: string[], image: {src: string, alt: string}=. Each =img= in for a member should be in the format =img/{img_name}= where =img.src= is starting from the assets directory.
